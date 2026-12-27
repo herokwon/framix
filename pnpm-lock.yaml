@@ -35,7 +35,7 @@ importers:
         version: 3.1.0
       '@chromatic-com/storybook':
         specifier: ^5.0.0
-        version: 5.6.0(storybook@10.6.11(@types/react@19.3.4)(prettier@3.8.4)(react@19.3.1))
+        version: 5.6.2(storybook@10.6.11(@types/react@19.3.4)(prettier@3.8.4)(react@19.3.1))
       '@eslint/js':
         specifier: ^9.39.2
         version: 9.39.5
@@ -356,11 +356,11 @@ packages:
     resolution: {integrity: sha512-kB0RCF6bybhXpkCi9Gc9gGksYRN/txIrTt6zJwMxhlcr1lCdZvhJz7QaMVLDaLPHBn+Jnr0CPivPPHfez5kLDA==}
     engines: {node: ^22.11 || ^24 || >=26}
 
-  '@chromatic-com/storybook@5.6.0':
-    resolution: {integrity: sha512-Z7YMtr9DVwegQeWcBeQaiK5dLcAvgpX53Qr/eGGYTyAEqTb1meUr5VQNq1wmst0Lj+gT6lQEco0PuFfUuf3jzA==}
-    engines: {node: '>=20.0.0', yarn: '>=1.22.18'}
+  '@chromatic-com/storybook@5.6.2':
+    resolution: {integrity: sha512-ACdfGCBxZlrwtK4MWNbpyLorpxlG/R7mDLUSZHwr64MHlkFSJQfgcpemoSiMEJg26kTexTJN+QkAIpIBwl6A8w==}
+    engines: {node: '>=20.0.0'}
     peerDependencies:
-      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
+      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0 || ^11.2.0-0 || ^11.5.0-0 || ^11.6.0-0
 
   '@clack/core@1.6.0':
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
@@ -4160,7 +4160,7 @@ snapshots:
       human-id: 4.2.2
       yaml: 2.9.0
 
-  '@chromatic-com/storybook@5.6.0(storybook@10.6.11(@types/react@19.3.4)(prettier@3.8.4)(react@19.3.1))':
+  '@chromatic-com/storybook@5.6.2(storybook@10.6.11(@types/react@19.3.4)(prettier@3.8.4)(react@19.3.1))':
     dependencies:
       '@neoconfetti/react': 1.0.0
       chromatic: 18.13.2
